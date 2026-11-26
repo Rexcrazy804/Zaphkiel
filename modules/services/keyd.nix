@@ -9,17 +9,12 @@
           esc = "capslock";
           # compose = "overload(menu_layer, compose)";
         };
-        "alt_motion:A" = {
+        "alt_motion" = {
           h = "left";
           j = "down";
           k = "up";
           l = "right";
           b = "C-left";
-          ";" = "backspace";
-
-          # ensures that capslock + enter/backspace doesn't become A+enter/backspace
-          enter = "enter";
-          backspace = "backspace";
         };
       };
     };

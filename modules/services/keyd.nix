@@ -8,7 +8,6 @@
           capslock = "overload(alt_motion, esc)";
           esc = "capslock";
           # compose = "overload(menu_layer, compose)";
-          leftalt = "layer(menu_layer)";
         };
         "alt_motion:A" = {
           h = "left";
@@ -21,18 +20,6 @@
           # ensures that capslock + enter/backspace doesn't become A+enter/backspace
           enter = "enter";
           backspace = "backspace";
-        };
-        "menu_layer:A" = {
-          "1" = "1";
-          "2" = "2";
-          "3" = "3";
-          q = "4";
-          w = "5";
-          e = "6";
-          a = "7";
-          s = "8";
-          d = "9";
-          c = "0";
         };
       };
     };

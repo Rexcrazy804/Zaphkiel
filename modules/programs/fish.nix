@@ -115,6 +115,7 @@ in {
       lse = "eza --icons --group-directories-first -1";
     };
     shellAliases = {
+      em = "emacs -nw";
       ls = "eza --icons --group-directories-first -1";
       snow = rebuildCommand;
       snowboot = "${rebuildCommand} boot";

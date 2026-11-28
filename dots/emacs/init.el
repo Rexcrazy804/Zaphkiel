@@ -35,3 +35,8 @@
   "a function to find expression in the current working directory"
   (interactive "sExpression: ")
   (compile (format "grep -rn \"%s\" --exclude-dir={.jj,.git}" expr)))
+
+(defun nixos-rebuild (sub-command)
+  "a function to invoke nixos rebuild with the given subcommand"
+  (interactive (list (read-string "Subcommand: " "switch")))
+    (compile (format "nixos-rebuild \"%s\" --flake ~/nixos --sudo" sub-command)))

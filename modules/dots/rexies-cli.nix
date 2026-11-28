@@ -22,5 +22,6 @@ in {
     "yazi/yazi.toml".source = dots + "/yazi/yazi.toml";
     "yazi/keymap.toml".source = dots + "/yazi/keymap.toml";
     "booru/config.toml".source = dots + "/booru/config.toml";
+    "emacs/init.el".source = dots + "/emacs/init.el";
   };
 }

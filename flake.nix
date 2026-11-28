@@ -43,6 +43,9 @@
 
       slimv = pkgs.callPackage ./flake/packages/slimv {};
 
+      # Yes, do not question how I ended up on Emacs after over 5 years of gooning to vim
+      emacs = pkgs.callPackage ./flake/packages/emacs {};
+
       stash = pkgs.symlinkJoin {
         inherit (stp) meta version pname;
         paths = [stp];

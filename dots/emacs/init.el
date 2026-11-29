@@ -7,10 +7,11 @@
 (load-theme 'leuven-dark t)
 (set-face-attribute 'default nil :background "unspecified-bg") ; transparent background
 
-;; set global variables
+;; set global paths for files that typically clutter cwd / .config/emacs
 (setq backup-directory-alist `(("." . "/home/rexies/.cache/emacs/backups")))
 (setq auto-save-list-file-prefix "/home/rexies/.cache/emacs/auto-save-list/.saves-")
-(setq auto-save-file-name-transforms `((".*" "/home/rexies/.cache/emacs/lockfiles/" t)))
+(setq auto-save-file-name-transforms `((".*" "/home/rexies/.cache/emacs/saves/" t)))
+(setq lock-file-name-transforms `((".*" "/home/rexies/.cache/emacs/lockfiles/" t)))
 
 ;; set buffer defaults
 (setq-default display-line-numbers-type 'relative)

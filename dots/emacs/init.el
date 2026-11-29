@@ -5,7 +5,8 @@
 
 ;; set theme
 (load-theme 'leuven-dark t)
-(set-face-attribute 'default nil :background "unspecified-bg") ; transparent background
+(unless (display-graphic-p) ; ensure transparent background for emacs nw
+  (set-face-attribute 'default nil :background "unspecified-bg"))
 
 ;; set global paths for files that typically clutter cwd / .config/emacs
 (setq backup-directory-alist `(("." . "/home/rexies/.cache/emacs/backups")))

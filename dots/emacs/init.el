@@ -1,4 +1,4 @@
-;; disable unwanted ui components  -*- lexical-binding: nil; -*-
+;; disable unwanted ui components  -*- lexical-binding: t; -*-
 (tool-bar-mode 0)
 (menu-bar-mode 0)
 (scroll-bar-mode 0)

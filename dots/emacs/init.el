@@ -34,11 +34,24 @@
 
 ;; Utility Functions
 (defun find-in-files (expr)
-  "a function to find expression in the current working directory"
+  "find expression in the current working directory"
   (interactive "sExpression: ")
-  (compile (format "grep -rn \"%s\" --exclude-dir={.jj,.git}" expr)))
+  (let* ((buf-file (buffer-file-name))
+	 (dir (if (null buf-file)
+		  default-directory
+		(locate-dominating-file buf-file ".git"))))
+    (compile (format "rg --ignore-case --no-heading -n '%s' %s" expr dir))))
+
+(defun find-git-files (expr)
+  "find git files in the current git directory"
+  (interactive "sExpression: ")
+  (compile (format "jj file list --template 'self.path().absolute() ++ \":0:\\n\"' | rg --ignore-case '%s'" expr)))
 
 (defun nixos-rebuild (sub-command)
-  "a function to invoke nixos rebuild with the given subcommand"
+  "invoke nixos rebuild with the given subcommand"
   (interactive (list (read-string "Subcommand: " "switch")))
-    (compile (format "nixos-rebuild \"%s\" --flake ~/nixos --sudo" sub-command)))
+  (compile (format "nixos-rebuild \"%s\" --flake ~/nixos --sudo" sub-command)))
+
+;; Keybindings
+(global-set-key (kbd "C-x M-w") 'find-in-files)
+(global-set-key (kbd "C-x M-f") 'find-git-files)

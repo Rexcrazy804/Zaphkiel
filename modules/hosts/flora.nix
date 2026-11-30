@@ -8,6 +8,7 @@
   inherit (config.nixpkgs.hostPlatform) system;
   inherit (inputs.self.paths) dots;
   inherit (inputs.self.legacyPackages.${system}) sources;
+  inherit (inputs.self.packages.${system}) emacs;
 
   username = "nixos";
 in {
@@ -40,6 +41,7 @@ in {
       pkgs.delta
       pkgs.yazi
       pkgs.foot
+      emacs
     ];
   };
 
@@ -78,6 +80,7 @@ in {
       "yazi/keymap.toml".source = dots' + "/yazi/keymap.toml";
       "foot/foot.ini".source = dots' + "/foot/foot.ini";
       "foot/rose-pine.ini".source = sources.rosep-foot + "/rose-pine";
+      "emacs/init.el".source = dots' + "/emacs/init.el";
     };
   };
 }

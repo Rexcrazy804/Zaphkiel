@@ -20,6 +20,7 @@
 
 ;; enable global modes
 (global-display-line-numbers-mode 1)
+(recentf-mode 1)
 
 ;; hooks for lispy files
 (add-hook 'emacs-lisp-mode-hook #'paredit-mode)

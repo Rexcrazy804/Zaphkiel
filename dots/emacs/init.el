@@ -53,5 +53,6 @@
   (compile (format "nixos-rebuild \"%s\" --flake ~/nixos --sudo" sub-command)))
 
 ;; Keybindings
+(windmove-default-keybindings)
 (global-set-key (kbd "C-x M-w") 'find-in-files)
 (global-set-key (kbd "C-x M-f") 'find-git-files)

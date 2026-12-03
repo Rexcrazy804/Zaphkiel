@@ -136,8 +136,18 @@ in {
       set fish_cursor_insert line blink
       set -Ux LS_COLORS $(cat ${paths.dots + /fish/rose-pine-lscolors})
       set -Ux FZF_DEFAULT_OPTS ${fzf-options}
-      fish_vi_key_bindings
 
+      # ensure that I don't kms when I open fish from emacs term
+      if set -q EMACSLOADPATH
+        fish_default_key_bindings
+      else
+        fish_vi_key_bindings
+      end
+
+      function fish_title
+        true
+      end
+        
       function fish_user_key_bindings
         bind --mode insert alt-c 'cdi; commandline -f repaint'
         bind --mode insert alt-f 'fzf-file-widget'

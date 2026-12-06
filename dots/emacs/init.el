@@ -17,6 +17,7 @@
 ;; set buffer defaults
 (setq-default display-line-numbers-type 'relative)
 (setq-default select-enable-clipboard nil)
+(setq-default indent-tabs-mode nil)
 
 ;; enable global modes
 (global-display-line-numbers-mode 1)

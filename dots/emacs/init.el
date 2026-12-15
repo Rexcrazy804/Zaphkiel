@@ -14,6 +14,15 @@
 (setq auto-save-file-name-transforms `((".*" ,(format "/home/%s/.cache/emacs/saves/" user-login-name) t)))
 (setq lock-file-name-transforms `((".*" ,(format "/home/%s/.cache/emacs/lockfiles/" user-login-name) t)))
 
+;; enable features for nicer mini buffer experience
+(setq minibuffer-visible-completions t)
+(setq completions-detailed t)
+(setq completions-group t)
+(setq completion-auto-select 'second-tab)
+(setq completion-eager-update t)
+(setq completion-styles '(basic emacs22 flex))
+(setq tab-always-indent 'complete)
+
 ;; set buffer defaults
 (setq-default display-line-numbers-type 'relative)
 (setq-default select-enable-clipboard nil)

@@ -22,6 +22,11 @@
 ;; enable global modes
 (global-display-line-numbers-mode 1)
 (recentf-mode 1)
+(savehist-mode 1)
+(save-place-mode 1)
+(delete-selection-mode 1)
+(which-key-mode 1)
+(global-completion-preview-mode 1)
 
 ;; hooks for lispy files
 (add-hook 'emacs-lisp-mode-hook #'paredit-mode)

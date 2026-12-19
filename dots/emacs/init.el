@@ -27,6 +27,7 @@
 (setq-default display-line-numbers-type 'relative)
 (setq-default select-enable-clipboard nil)
 (setq-default indent-tabs-mode nil)
+(setq-default truncate-lines t)
 
 ;; enable global modes
 (global-display-line-numbers-mode 1)

@@ -20,6 +20,7 @@
 (setq auto-save-list-file-prefix (format "%s/.saves-" (make-cachedir "auto-save-list")))
 (setq auto-save-file-name-transforms `((".*" ,(make-cachedir "saves") t)))
 (setq lock-file-name-transforms `((".*" ,(make-cachedir "lockfiles") t)))
+(setq custom-file (concat +emacs-cache-dir+ "custom.el"))
 
 ;; enable features for nicer mini buffer experience
 (setq minibuffer-visible-completions t)

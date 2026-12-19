@@ -9,10 +9,17 @@
   (set-face-attribute 'default nil :background "unspecified-bg"))
 
 ;; set global paths for files that typically clutter cwd / .config/emacs
-(setq backup-directory-alist `(("." . ,(format "/home/%s/.cache/emacs/backups" user-login-name))))
-(setq auto-save-list-file-prefix (format "/home/%s/.cache/emacs/auto-save-list/.saves-" user-login-name))
-(setq auto-save-file-name-transforms `((".*" ,(format "/home/%s/.cache/emacs/saves/" user-login-name) t)))
-(setq lock-file-name-transforms `((".*" ,(format "/home/%s/.cache/emacs/lockfiles/" user-login-name) t)))
+(defconst +emacs-cache-dir+ (format "/home/%s/.cache/emacs/" user-login-name))
+(defun make-cachedir (dirname)
+  "creates a cachedir and returns its full apth"
+  (let ((cachedir (concat +emacs-cache-dir+ dirname)))
+    (files--ensure-directory cachedir)
+    cachedir))
+
+(setq backup-directory-alist `(("." . ,(make-cachedir "backups"))))
+(setq auto-save-list-file-prefix (format "%s/.saves-" (make-cachedir "auto-save-list")))
+(setq auto-save-file-name-transforms `((".*" ,(make-cachedir "saves") t)))
+(setq lock-file-name-transforms `((".*" ,(make-cachedir "lockfiles") t)))
 
 ;; enable features for nicer mini buffer experience
 (setq minibuffer-visible-completions t)

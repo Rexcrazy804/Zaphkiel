@@ -43,14 +43,6 @@
 (add-hook 'emacs-lisp-mode-hook #'paredit-mode)
 (add-hook 'slime-mode-hook #'paredit-mode)
 
-;; auto load slime when opening lisp files
-(add-hook 'slime-mode-hook
-	  (lambda ()
-	    (unless (slime-connected-p)
-	      (setq inferior-lisp-program (or (executable-find "sbcl")
-					      (user-error "sbcl executable not found in PATH.")))
-	      (save-excursion (slime)))))
-
 ;; Utility Functions
 (defun find-in-files (expr)
   "find expression in the current working directory"

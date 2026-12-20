@@ -91,6 +91,15 @@
 ;; Keybindings
 (windmove-default-keybindings)
 (global-set-key (kbd "C-x C-r") 'recentf-open-files)
+; eglot
+(with-eval-after-load 'eglot
+  (keymap-set eglot-mode-map "C-c l r" #'eglot-rename)
+  (keymap-set eglot-mode-map "C-c l a" #'eglot-code-actions)
+  (keymap-set eglot-mode-map "C-c l f" #'eglot-format))
+; flymake
+(with-eval-after-load 'flymake
+  (keymap-set flymake-mode-map "M-n" #'flymake-goto-next-error)
+  (keymap-set flymake-mode-map "M-p" #'flymake-goto-prev-error))
 ; clipboard access. Typically handled by terminal, only set for graphical mode
 (when (display-graphic-p)
   (global-set-key (kbd "C-S-V") 'clipboard-yank)

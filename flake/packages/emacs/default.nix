@@ -2,34 +2,32 @@
   lib,
   emacsPackagesFor,
   emacs,
-  symlinkJoin,
-  makeWrapper,
   # extra packages wrapped with emacs
   nib,
   alejandra,
+  runCommand,
 }: let
   extraPkgs = [
     nib
     alejandra
   ];
-
-  emacs-wrapped = symlinkJoin {
-    inherit (emacs) pname version meta;
-
-    paths = [emacs];
-    nativeBuildInputs = [makeWrapper];
-
-    postBuild = ''
-      wrapProgram $out/bin/emacs \
-        --prefix PATH : ${lib.makeBinPath extraPkgs}
-    '';
-  };
 in
-  (emacsPackagesFor emacs-wrapped).emacsWithPackages (epkgs: [
+  (emacsPackagesFor emacs).emacsWithPackages (epkgs: [
     epkgs.nix-mode
     epkgs.slime
     epkgs.paredit
     epkgs.markdown-mode
     epkgs.envrc
     epkgs.nix-ts-mode
+    # tree sitter
+    epkgs.treesit-grammars.with-all-grammars
+    # using symlinkjoin ends up with tresitter being broken among other things
+    # so this is a hacky way to add extra packages.
+    (runCommand "default.el" {} ''
+      mkdir -p $out/share/emacs/site-lisp
+      cat <<EOF > $out/share/emacs/site-lisp/default.el
+      ;; -*- lexical-binding: t; -*-
+      (setenv "PATH" (concat "${lib.makeBinPath extraPkgs}" ":" (getenv "PATH")))
+      EOF
+    '')
   ])

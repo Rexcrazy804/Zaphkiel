@@ -30,4 +30,5 @@ in
       (setenv "PATH" (concat "${lib.makeBinPath extraPkgs}" ":" (getenv "PATH")))
       EOF
     '')
+    (epkgs.callPackage ./plugins/jj-diff.nix {})
   ])

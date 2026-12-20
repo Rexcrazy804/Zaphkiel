@@ -32,6 +32,7 @@ in {
     ../programs/winboat.nix
     ../programs/booru-hs.nix
     ../programs/legendary.nix
+    ../programs/bash.nix
   ];
 
   # info

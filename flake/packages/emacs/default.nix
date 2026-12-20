@@ -1,7 +1,7 @@
 {
   lib,
   emacsPackagesFor,
-  emacs,
+  emacs-pgtk,
   # extra packages wrapped with emacs
   nib,
   alejandra,
@@ -12,7 +12,7 @@
     alejandra
   ];
 in
-  (emacsPackagesFor emacs).emacsWithPackages (epkgs: [
+  (emacsPackagesFor emacs-pgtk).emacsWithPackages (epkgs: [
     epkgs.nix-mode
     epkgs.slime
     epkgs.paredit

@@ -37,6 +37,7 @@
 (setq completion-styles '(basic emacs22 flex))
 (setq tab-always-indent 'complete)
 (setq read-buffer-completion-ignore-case t)
+(setq read-file-name-completion-ignore-case t)
 
 ;; set buffer defaults
 (setq-default display-line-numbers-type 'relative)

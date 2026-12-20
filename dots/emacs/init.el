@@ -3,6 +3,9 @@
 (menu-bar-mode 0)
 (scroll-bar-mode 0)
 
+;; disable annoyances
+(setq ring-bell-function 'ignore)
+
 ;; set theme
 (load-theme 'leuven-dark t)
 (unless (display-graphic-p) ; ensure transparent background for emacs nw

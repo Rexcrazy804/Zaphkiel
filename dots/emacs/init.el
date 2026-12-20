@@ -101,8 +101,7 @@
 (with-eval-after-load 'flymake
   (keymap-set flymake-mode-map "M-n" #'flymake-goto-next-error)
   (keymap-set flymake-mode-map "M-p" #'flymake-goto-prev-error))
-; clipboard access. Typically handled by terminal, only set for graphical mode
-(when (display-graphic-p)
-  (global-set-key (kbd "C-S-V") 'clipboard-yank)
-  (global-set-key (kbd "C-S-C") 'clipboard-kill-ring-save)
-  (global-set-key (kbd "C-S-X") 'clipboard-kill-region))
+; clipboard access. Typically handled by terminal
+(global-set-key (kbd "C-S-V") 'clipboard-yank)
+(global-set-key (kbd "C-S-C") 'clipboard-kill-ring-save)
+(global-set-key (kbd "C-S-X") 'clipboard-kill-region)

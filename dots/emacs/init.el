@@ -5,6 +5,7 @@
 
 ;; disable annoyances
 (setq ring-bell-function 'ignore)
+(setq inhibit-startup-screen t)
 
 ;; set theme
 (load-theme 'leuven-dark t)

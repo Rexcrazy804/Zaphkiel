@@ -5,16 +5,17 @@
   symlinkJoin,
   makeWrapper,
   # extra packages wrapped with emacs
-  nil,
+  nib,
   alejandra,
 }: let
   extraPkgs = [
-    nil
+    nib
     alejandra
   ];
 
   emacs-wrapped = symlinkJoin {
     inherit (emacs) pname version meta;
+
     paths = [emacs];
     nativeBuildInputs = [makeWrapper];
 
@@ -30,4 +31,5 @@ in
     epkgs.paredit
     epkgs.markdown-mode
     epkgs.envrc
+    epkgs.nix-ts-mode
   ])

@@ -46,7 +46,9 @@
       nib = inputs.nib-lsp.packages.${system}.default;
 
       # Yes, do not question how I ended up on Emacs after over 5 years of gooning to vim
-      emacs = pkgs.callPackage ./flake/packages/emacs {};
+      emacs = pkgs.callPackage ./flake/packages/emacs {
+        inherit (self.packages.${system}) nib;
+      };
 
       stash = pkgs.symlinkJoin {
         inherit (stp) meta version pname;

@@ -55,6 +55,9 @@
 (add-hook 'emacs-lisp-mode-hook #'paredit-mode)
 (add-hook 'slime-mode-hook #'paredit-mode)
 
+;; direnv / envrc hook
+(add-hook 'after-init-hook 'envrc-global-mode)
+
 ;; Utility Functions
 (defun find-in-files (expr)
   "find expression in the current working directory"

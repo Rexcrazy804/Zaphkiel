@@ -7,4 +7,5 @@
   epkgs.slime
   epkgs.paredit
   epkgs.markdown-mode
+  epkgs.envrc
 ])

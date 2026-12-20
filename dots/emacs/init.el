@@ -51,12 +51,21 @@
 (delete-selection-mode 1)
 (which-key-mode 1)
 
+;; eglot configuration
+(with-eval-after-load 'eglot
+  (add-to-list 'eglot-server-programs
+               '((nix-mode nix-ts-mode) . ("nib" "lsp"))))
+
 ;; hooks for lispy files
 (add-hook 'emacs-lisp-mode-hook #'paredit-mode)
 (add-hook 'slime-mode-hook #'paredit-mode)
 
 ;; direnv / envrc hook
 (add-hook 'after-init-hook 'envrc-global-mode)
+
+;; eglot hooks
+(add-hook 'nix-mode-hook #'eglot-ensure)
+(add-hook 'nix-ts-mode-hook #'eglot-ensure)
 
 ;; Utility Functions
 (defun find-in-files (expr)

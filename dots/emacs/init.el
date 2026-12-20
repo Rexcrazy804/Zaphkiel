@@ -9,6 +9,7 @@
 ;; set theme
 (load-theme 'leuven-dark t)
 (unless (display-graphic-p) ; ensure transparent background for emacs nw
+(set-frame-font "CaskaydiaMono NF-12" nil t t)
   (set-face-attribute 'default nil :background "unspecified-bg"))
 
 ;; set global paths for files that typically clutter cwd / .config/emacs

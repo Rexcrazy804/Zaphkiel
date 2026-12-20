@@ -90,8 +90,6 @@
 
 ;; Keybindings
 (windmove-default-keybindings)
-(global-set-key (kbd "C-x M-w") 'find-in-files)
-(global-set-key (kbd "C-x M-f") 'find-git-files)
 (global-set-key (kbd "C-x C-r") 'recentf-open-files)
 ; clipboard access. Typically handled by terminal, only set for graphical mode
 (when (display-graphic-p)

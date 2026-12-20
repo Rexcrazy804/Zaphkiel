@@ -43,6 +43,8 @@
 
       slimv = pkgs.callPackage ./flake/packages/slimv {};
 
+      nib = inputs.nib-lsp.packages.${system}.default;
+
       # Yes, do not question how I ended up on Emacs after over 5 years of gooning to vim
       emacs = pkgs.callPackage ./flake/packages/emacs {};
 
@@ -121,6 +123,10 @@
       url = "github:Rexcrazy804/haskell-todo";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.systems.follows = "systems";
+    };
+    nib-lsp = {
+      url = "github:manic-systems/nib";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 }

@@ -80,3 +80,8 @@
 (global-set-key (kbd "C-x M-w") 'find-in-files)
 (global-set-key (kbd "C-x M-f") 'find-git-files)
 (global-set-key (kbd "C-x C-r") 'recentf-open-files)
+; clipboard access. Typically handled by terminal, only set for graphical mode
+(when (display-graphic-p)
+  (global-set-key (kbd "C-S-V") 'clipboard-yank)
+  (global-set-key (kbd "C-S-C") 'clipboard-kill-ring-save)
+  (global-set-key (kbd "C-S-X") 'clipboard-kill-region))

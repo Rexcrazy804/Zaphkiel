@@ -8,7 +8,7 @@
 
 ;; set theme
 (load-theme 'leuven-dark t)
-(set-frame-font "CaskaydiaMono NF-12" nil t t)
+(set-frame-font "CaskaydiaMono NF-12:antialias=subpixel" nil t t)
 ; ensure transparent background for emacs nw
 (unless (display-graphic-p)
   (set-face-attribute 'default nil :background "unspecified-bg"))

@@ -22,8 +22,9 @@ private-commits = "description('wip:*') | description('private:*') | description
 
 [ui]
 default-command = "diff"
-diff-editor = ["nvim", "-c", "HunkDiffEditor $left $right $output"]
 diff-instructions = false
+editor = ["emacs", "-nw"]
+diff-editor = "jj-diff"
 
 [aliases]
 push = ["git", "push"]
@@ -53,6 +54,14 @@ enabled = true
 command = ["taplo", "format", "-"]
 patterns = ["**/*.toml"]
 enabled = true
+
+[merge-tools.jj-diff]
+program = "emacs"
+edit-args = [
+  "-nw",
+  "--eval",
+  "(progn (jj-diff-tool \"$left\" \"$right\") (delete-other-windows))",
+]
 
 [templates]
 git_push_bookmark = '"rexies/push-" ++ change_id.short()'

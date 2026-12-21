@@ -75,6 +75,13 @@
 (add-hook 'nix-mode-hook #'eglot-ensure)
 (add-hook 'nix-ts-mode-hook #'eglot-ensure)
 
+;; emacs client hooks
+(add-hook 'server-after-make-frame-hook
+          (lambda ()
+            ;; there is a need to redo this one new emacsclient frames
+            (unless (display-graphic-p)
+              (set-face-attribute 'default nil :background "unspecified-bg"))))
+
 ;; Utility Functions
 (defun find-in-files (expr)
   "find expression in the current working directory"

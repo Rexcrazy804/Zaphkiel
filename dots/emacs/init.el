@@ -97,7 +97,7 @@
 
 ;; Keybindings
 (windmove-default-keybindings)
-(global-set-key (kbd "C-x C-r") 'recentf-open-files)
+(keymap-global-set "C-x C-r" 'recentf-open-files)
 ; eglot
 (with-eval-after-load 'eglot
   (keymap-set eglot-mode-map "C-c l r" #'eglot-rename)
@@ -108,6 +108,6 @@
   (keymap-set flymake-mode-map "M-n" #'flymake-goto-next-error)
   (keymap-set flymake-mode-map "M-p" #'flymake-goto-prev-error))
 ; clipboard access. Typically handled by terminal
-(global-set-key (kbd "C-S-V") 'clipboard-yank)
-(global-set-key (kbd "C-S-C") 'clipboard-kill-ring-save)
-(global-set-key (kbd "C-S-X") 'clipboard-kill-region)
+(keymap-global-set "C-S-V" 'clipboard-yank)
+(keymap-global-set "C-S-C" 'clipboard-kill-ring-save)
+(keymap-global-set "C-S-X" 'clipboard-kill-region)

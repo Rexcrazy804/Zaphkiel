@@ -45,6 +45,7 @@
 (setq-default select-enable-clipboard nil)
 (setq-default indent-tabs-mode nil)
 (setq-default truncate-lines t)
+(setq-default explicit-shell-file-name "/run/current-system/sw/bin/bash") ; fish kinda sucks when used within emacs
 
 ;; enable global modes
 (global-display-line-numbers-mode 1)

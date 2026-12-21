@@ -46,6 +46,8 @@
 (setq-default indent-tabs-mode nil)
 (setq-default truncate-lines t)
 (setq-default explicit-shell-file-name "/run/current-system/sw/bin/bash") ; fish kinda sucks when used within emacs
+(setq-default eldoc-echo-area-use-multiline-p nil)
+
 ;; major mode remaps
 (add-to-list 'major-mode-remap-alist '(nix-mode . nix-ts-mode))
 

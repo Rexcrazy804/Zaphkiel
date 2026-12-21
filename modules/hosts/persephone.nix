@@ -6,7 +6,7 @@
 }: let
   inherit (config.nixpkgs.hostPlatform) system;
   inherit (inputs.self.legacyPackages.${system}) images;
-  inherit (inputs.self.packages.${system}) equibop slimv emacs;
+  inherit (inputs.self.packages.${system}) equibop slimv;
   inherit (inputs.self) paths;
 in {
   imports = [
@@ -33,6 +33,7 @@ in {
     ../programs/booru-hs.nix
     ../programs/legendary.nix
     ../programs/bash.nix
+    ../programs/emacs.nix
   ];
 
   # info
@@ -82,7 +83,6 @@ in {
   users.users."rexies".packages = [
     equibop
     slimv
-    emacs
   ];
 
   hjem.users.rexies = {

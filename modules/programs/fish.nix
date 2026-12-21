@@ -115,7 +115,7 @@ in {
       lse = "eza --icons --group-directories-first -1";
     };
     shellAliases = {
-      em = "emacs -nw";
+      em = "emacsclient -nw";
       ls = "eza --icons --group-directories-first -1";
       snow = rebuildCommand;
       snowboot = "${rebuildCommand} boot";
@@ -147,7 +147,7 @@ in {
       function fish_title
         true
       end
-        
+      
       function fish_user_key_bindings
         bind --mode insert alt-c 'cdi; commandline -f repaint'
         bind --mode insert alt-f 'fzf-file-widget'

@@ -97,7 +97,7 @@
 
 ;; Keybindings
 (windmove-default-keybindings)
-(keymap-global-set "C-x C-r" 'recentf-open-files)
+(keymap-global-set "C-c r" 'recentf-open-files)
 (keymap-global-set "C-c j" 'jj-diff)
 ; eglot
 (with-eval-after-load 'eglot

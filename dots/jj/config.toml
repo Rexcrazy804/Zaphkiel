@@ -23,7 +23,7 @@ private-commits = "description('wip:*') | description('private:*') | description
 [ui]
 default-command = "diff"
 diff-instructions = false
-editor = ["emacs", "-nw"]
+editor = ["emacsclient", "-nw"]
 diff-editor = "jj-diff"
 
 [aliases]
@@ -56,7 +56,7 @@ patterns = ["**/*.toml"]
 enabled = true
 
 [merge-tools.jj-diff]
-program = "emacs"
+program = "emacsclient"
 edit-args = [
   "-nw",
   "--eval",

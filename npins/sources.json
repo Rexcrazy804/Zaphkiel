@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v3.2",
-      "revision": "a8df6d7f3db913125deca05141815d9107ade086",
-      "url": "https://api.github.com/repos/Xpl0itU/WiiUDownloader/tarball/refs/tags/v3.2",
-      "hash": "sha256-mCiYRoEwWtDQwQy9gFOAlcnsMyB4I1jW5h6NIIRLjGg="
+      "version": "v3.4",
+      "revision": "184a7cbd755568d7d1b54a479a7e3415be45d407",
+      "url": "https://api.github.com/repos/Xpl0itU/WiiUDownloader/tarball/refs/tags/v3.4",
+      "hash": "sha256-FQGJXt0ve44DB3mv69G6XjPy3ypZMT+XOOabu2+rAHc="
     },
     "catp-bat": {
       "type": "Git",
@@ -51,9 +51,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "48d7c3db291a2c7c1825905c227a6bc81c83b837",
-      "url": "https://github.com/ibhagwan/fzf-lua/archive/48d7c3db291a2c7c1825905c227a6bc81c83b837.tar.gz",
-      "hash": "sha256-a2JszXDKcRcB5KzsedpJ4y14aUMgyn1HR+9GjjKpcDg="
+      "revision": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
+      "url": "https://github.com/ibhagwan/fzf-lua/archive/eabc3960f3b6748f4d799ab7d5774538b5150f4c.tar.gz",
+      "hash": "sha256-r11aJsR1MDV0RE0QKdodN4hekqGQUuG3GvnIhNIg/bs="
     },
     "image.nvim": {
       "type": "Git",
@@ -79,10 +79,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "0.18.0",
-      "revision": "a21b10fcbe6156b76ea96178d1941de5cb36137f",
-      "url": "https://api.github.com/repos/DreamMaoMao/mangowc/tarball/refs/tags/0.18.0",
-      "hash": "sha256-gRe1QxNkNZ0mriIuQqS5RDCnuXNroHcNY0fJiLwGVmc="
+      "version": "0.19.20",
+      "revision": "a1b6ffad602decd05ee7b7766db748575df64c5c",
+      "url": "https://api.github.com/repos/DreamMaoMao/mangowc/tarball/refs/tags/0.19.20",
+      "hash": "sha256-St/fpkVXn9XHrEY2zEbB5I40BjkKba+6a56ghsLMaXA="
     },
     "mini.align": {
       "type": "Git",
@@ -93,9 +93,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "77d7446b9f2452193f13ced9fb73a8b3aa4a4f4d",
-      "url": "https://github.com/nvim-mini/mini.align/archive/77d7446b9f2452193f13ced9fb73a8b3aa4a4f4d.tar.gz",
-      "hash": "sha256-Vhr3mE1CBwQca+B2CsepZe6CKSjtRlDUpKSb/Y9uh3Q="
+      "revision": "b66a8300762ba0ec34236c995f6d45031f9d089c",
+      "url": "https://github.com/nvim-mini/mini.align/archive/b66a8300762ba0ec34236c995f6d45031f9d089c.tar.gz",
+      "hash": "sha256-R1Lcc447umgJ/63CNCnFdagyE6x815PuhMDRcF0OMkM="
     },
     "mini.cursorword": {
       "type": "Git",
@@ -106,9 +106,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d06a70d2779851b2119459943312a4215039b153",
-      "url": "https://github.com/nvim-mini/mini.cursorword/archive/d06a70d2779851b2119459943312a4215039b153.tar.gz",
-      "hash": "sha256-brn06KPMUqIF73e9i9lsgoTMLhxpfsmElgVzxb/3rXA="
+      "revision": "fee9913b2a3c236704e1b53b54b0392e5769f20c",
+      "url": "https://github.com/nvim-mini/mini.cursorword/archive/fee9913b2a3c236704e1b53b54b0392e5769f20c.tar.gz",
+      "hash": "sha256-aMvNb3Cxwt7Y2qoxv+phIdS7IKmr5k+B9i9UatYzQOM="
     },
     "neorg": {
       "type": "Git",

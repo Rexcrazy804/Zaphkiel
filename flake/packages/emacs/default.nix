@@ -15,6 +15,11 @@
   epkgs.nix-ts-mode
   epkgs.treesit-grammars.with-all-grammars
 
+  # Lysec shilled this to me
+  # now I shill this to you
+  # with Love,
+  epkgs.meow
+
   # vendored plugins
   (epkgs.callPackage ./plugins/jj-diff.nix {})
 

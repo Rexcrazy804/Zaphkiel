@@ -20,7 +20,7 @@ in {
       };
       hash = mkOption {
         type = singleLineStr;
-        default = "sha256-thGnhVWeP2qcG5l5anhOQzGdb3jpcvooZqcptxlofJw=";
+        default = "sha256-mtYmBN+poIrinPKbJFy7swkqRwzgw0pWerOtR2bWLvk=";
         description = "Hash for the plugin";
       };
     };

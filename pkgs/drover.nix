@@ -1,5 +1,6 @@
 # Hack to bypass local restrictions on discord
 {
+  lib,
   fetchFromGitHub,
   stdenv,
   symlinkJoin,
@@ -35,10 +36,10 @@ stdenv.mkDerivation (final: {
       nativeBuildInputs = [makeWrapper];
 
       postBuild = ''
-        wrapProgram $out/bin/discord \
+        wrapProgram $out/bin/${discord.meta.mainProgram} \
           --prefix LD_PRELOAD : "$out/lib/drover.so"
 
-        wrapProgram $out/bin/Discord \
+        wrapProgram $out/bin/${lib.strings.toSentenceCase discord.meta.mainProgram} \
           --prefix LD_PRELOAD : "$out/lib/drover.so"
       '';
     };

@@ -30,11 +30,12 @@
       });
 
     packages = eachSystem (system: let
+      inherit (inputs.self.legacyPackages.x86_64-linux.drover) wrapWithDrover;
       pkgs = pkgsOf.${system};
       stp = inputs.stash.packages.${system}.default;
     in {
       hjem-cli = inputs.hjem.packages.${system}.hjem;
-      equibop = pkgs.equibop;
+      equibop = wrapWithDrover pkgs.equibop;
 
       xvim = pkgs.callPackage ./flake/packages/xvim {
         inherit (self.legacyPackages.${system}) sources;

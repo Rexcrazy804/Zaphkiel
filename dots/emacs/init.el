@@ -27,6 +27,9 @@
 (setq auto-save-file-name-transforms `((".*" ,(make-cachedir "saves") t)))
 (setq lock-file-name-transforms `((".*" ,(make-cachedir "lockfiles") t)))
 (setq custom-file (concat +emacs-cache-dir+ "custom.el"))
+(setq save-place-file (concat +emacs-cache-dir+ "places.eld"))
+(setq recentf-save-file (concat +emacs-cache-dir+ "recentf.eld"))
+(setq savehist-file (concat +emacs-cache-dir+ "history"))
 (load custom-file)
 
 ;; enable features for nicer mini buffer experience

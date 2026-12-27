@@ -102,12 +102,18 @@
 (with-eval-after-load 'flymake
   (keymap-set flymake-mode-map "M-n" #'flymake-goto-next-error)
   (keymap-set flymake-mode-map "M-p" #'flymake-goto-prev-error))
+;; I do not like l and r for forward and backward when b and f is free
+(with-eval-after-load 'help
+  (keymap-unset help-mode-map "l")
+  (keymap-unset help-mode-map "r")
+  (keymap-set help-mode-map "b" 'help-go-back)
+  (keymap-set help-mode-map "f" 'help-go-forward))
 ; clipboard access. Typically handled by terminal
 (keymap-global-set "C-S-V" 'clipboard-yank)
 (keymap-global-set "C-S-C" 'clipboard-kill-ring-save)
 (keymap-global-set "C-S-X" 'clipboard-kill-region)
 
-;;; Meow - this should be in a seperate file?
+;;; meow - this should be in a seperate file?
 (defun meow-setup ()
   (setq meow-cheatsheet-layout meow-cheatsheet-layout-qwerty)
   (meow-motion-define-key

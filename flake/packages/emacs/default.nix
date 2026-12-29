@@ -4,6 +4,7 @@
   # extra packages wrapped with emacs
   nib,
   alejandra,
+  hunspell,
 }:
 (emacsPackagesFor emacs-pgtk).emacsWithPackages (epkgs: [
   # plugins
@@ -26,4 +27,7 @@
   # extra packages
   nib
   alejandra
+  (hunspell.withDicts (dicts: [
+    dicts.en-us
+  ]))
 ])

@@ -107,7 +107,6 @@
   (compile (format "nixos-rebuild \"%s\" --flake ~/nixos --sudo" sub-command)))
 
 ;; Keybindings
-(windmove-default-keybindings)
 (ffap-bindings)
 (keymap-global-set "C-c r" 'recentf-open-files)
 (keymap-global-set "C-c j" 'jj-diff)

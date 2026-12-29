@@ -106,11 +106,11 @@
         "nixpkgs": []
       },
       "locked": {
-        "lastModified": 1791632013,
-        "narHash": "sha256-xkatHz2jk+a9ItymU6zVob3LO5mOyGhYr4EAg38U4KM=",
+        "lastModified": 1798550213,
+        "narHash": "sha256-G1yChOtbVbN2/m2NH5GcBN3w1y7cTONp8FlBUmqKEKM=",
         "owner": "Rexcrazy804",
         "repo": "hjem-impure",
-        "rev": "9f54caff3b90d48e710dbadf523e181a549f09ee",
+        "rev": "ca3eaa0b01f72836df39c8e313d7801cdacde30b",
         "type": "github"
       },
       "original": {

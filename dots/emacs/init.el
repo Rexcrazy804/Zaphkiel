@@ -86,6 +86,9 @@
 (add-hook 'emacs-lisp-mode-hook #'paredit-mode)
 (add-hook 'slime-mode-hook #'paredit-mode)
 
+;; generic spell checking hook
+(add-hook 'prog-mode-hook #'flyspell-prog-mode)
+
 ;; direnv / envrc hook
 (add-hook 'after-init-hook 'envrc-global-mode)
 

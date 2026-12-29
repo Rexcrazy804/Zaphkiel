@@ -32,7 +32,8 @@
 (setq savehist-file (concat +emacs-cache-dir+ "history"))
 (load custom-file)
 
-;; enable features for nicer mini buffer experience
+;; Globals
+; enable features for nicer mini buffer experience
 (setq minibuffer-visible-completions t)
 (setq completions-detailed t)
 (setq completions-group t)
@@ -42,6 +43,16 @@
 (setq tab-always-indent 'complete)
 (setq read-buffer-completion-ignore-case t)
 (setq read-file-name-completion-ignore-case t)
+; better vc defaults
+(setq vc-deduce-backend-nonvc-modes t)
+(setq vc-find-revision-no-save t)
+(setq vc-follow-symlinks t)
+(setq vc-use-incoming-outgoing-prefixes t)
+; misc borrowed from newcomers preset
+(setq compilation-scroll-output 'first-error)
+(setq dired-auto-revert-buffer t)
+(setq mode-line-compact 'long)
+(setq tab-bar-show 1)
 
 ;; set buffer defaults
 (setq-default display-line-numbers-type 'relative)
@@ -50,6 +61,7 @@
 (setq-default truncate-lines t)
 (setq-default explicit-shell-file-name "/run/current-system/sw/bin/bash") ; fish kinda sucks when used within emacs
 (setq-default eldoc-echo-area-use-multiline-p nil)
+(setq-default view-read-only t)
 
 ;; major mode remaps
 (add-to-list 'major-mode-remap-alist '(nix-mode . nix-ts-mode))
@@ -61,6 +73,9 @@
 (save-place-mode 1)
 (delete-selection-mode 1)
 (which-key-mode 1)
+(vc-auto-revert-mode 1)
+(repeat-mode 1)
+(electric-pair-mode 1)
 
 ;; eglot configuration
 (with-eval-after-load 'eglot

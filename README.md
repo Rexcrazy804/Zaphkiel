@@ -26,33 +26,6 @@ https://github.com/user-attachments/assets/d11e9823-eb62-470c-9f0d-cb175bb60cbc
 - ~~Last revision where Zaphkiel was flake based~~ pre-npins flake config
   [0eee46d1e][flake-rev]
 
-## What in the nix is going on here?
-
-The flake implements the [dandruff pattern], without flake-parts.
-Should you try it? Well, perhaps you can?
-There is ZERO documentation about this besides my own configuration,
-HOWEVER, this is fairly trivial.
-
-I simply have two functions.
-The first accepts a path and generates a list of paths to nix files.
-The second accepts a list of either:
-
-1. a nix expression that is an attribute set or a function that returns an attribute set
-1. a path to a .nix file containing (1.)
-
-Each entry is first converted into an attribute set if not already (by calling the function)
-and then merged using `recursiveUpdate`.
-
-I was initially against recommending this since I ran into the problem of merging functions,
-deciding thus to hold off from recommending it till I've explored it further.
-But now, as I've moved to lladios' implementation of recursive merge,
-this is no longer and issue.
-
-Some interesting files to take a look at would be:
-
-- [nixosConfiguration.nix](flake/nixosConfigurations.nix) Automatic creation of hosts as long as a dandelion.hosts.<hostname> is defined.
-- [packages.nix](flake/packages.nix) + [packages-extra.nix](flake/packages-extra.nix) Showcases recursive merging
-
 ## Acknowledgement
 
 Firstly, I have to thank [sioodmy]
@@ -86,7 +59,6 @@ except wherever an explicit license is included.
 [argosnothing]: https://github.com/argosnothing
 [booru images]: dots/booru/preview.md
 [booru-hs]: https://github.com/Rexcrazy804/booru.hs
-[dandruff pattern]: https://github.com/Michael-C-Buckley/nixos/blob/cfb8cfa3ee815cbb216cc3b9361373be4837a126/documentation/intent.md#dendritic-nix
 [enddots]: https://github.com/end-4/dots-hyprland/tree/ii-qs/.config/quickshell
 [flake-rev]: https://github.com/Rexcrazy804/Zaphkiel/tree/0eee46d1e5d98c3b94d39795b73a39270fc61ad7
 [foot]: https://codeberg.org/dnkl/foot
